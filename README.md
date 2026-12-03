@@ -1,6 +1,12 @@
 # Developer Trends · 2020–2026
 
-A buildless, private webpage comparing the Stack Overflow Developer Surveys. The `dist` directory is the complete deployable site. No API keys, external chart libraries, build step, or runtime dependencies are required.
+A buildless, interactive webpage comparing the Stack Overflow Developer Surveys. The `dist` directory is the complete deployable site. No API keys, external chart libraries, build step, or runtime dependencies are required.
+
+## Live website
+
+https://manganjokean.github.io/developer-survey-trends-2020-2026/
+
+The main branch contains source files. The gh-pages branch publishes the contents of dist.
 
 ## Preview
 
@@ -16,4 +22,5 @@ From this directory, run `python -m http.server 4173 --bind 127.0.0.1 --director
 
 All numbers come from official Stack Overflow survey pages, verified December 3, 2026. Technology data uses All Respondents to the specific question. 2026 AI values are separated from earlier years because question wording and categories changed. Missing values are not treated as zero. The page explains sample changes and distinguishes reported use, planning, trust, and admiration.
 
-AI disclosure: OpenAI ChatGPT/Codex assisted with research, extraction, analysis, code, and testing. No numbers are AI forecasts. The live deployment is kept private at the user's request.
+AI disclosure: OpenAI ChatGPT/Codex assisted with research, extraction, analysis, code, and testing. No numbers are AI forecasts. The GitHub repository and GitHub Pages website are public. The earlier Sites deployment remains private.
+
