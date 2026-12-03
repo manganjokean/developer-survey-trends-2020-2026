@@ -1,0 +1,200 @@
+{
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "web": {
+    "2020": {
+      "Node.js": null,
+      "React": 35.9,
+      "jQuery": 43.3,
+      "Angular": 25.1,
+      "Vue.js": 17.3,
+      "Next.js": null,
+      "FastAPI": null
+    },
+    "2021": {
+      "Node.js": null,
+      "React": 40.14,
+      "jQuery": 34.42,
+      "Angular": 22.96,
+      "Vue.js": 18.97,
+      "Next.js": null,
+      "FastAPI": 3.88
+    },
+    "2022": {
+      "Node.js": 47.12,
+      "React": 42.62,
+      "jQuery": 28.57,
+      "Angular": 20.39,
+      "Vue.js": 18.82,
+      "Next.js": 13.52,
+      "FastAPI": 6.02
+    },
+    "2023": {
+      "Node.js": 42.65,
+      "React": 40.58,
+      "jQuery": 21.98,
+      "Angular": 17.46,
+      "Vue.js": 16.38,
+      "Next.js": 16.67,
+      "FastAPI": 7.42
+    },
+    "2024": {
+      "Node.js": 40.8,
+      "React": 39.5,
+      "jQuery": 21.4,
+      "Angular": 17.1,
+      "Vue.js": 15.4,
+      "Next.js": 17.9,
+      "FastAPI": 9.9
+    },
+    "2025": {
+      "Node.js": 48.7,
+      "React": 44.7,
+      "jQuery": 23.4,
+      "Angular": 18.2,
+      "Vue.js": 17.6,
+      "Next.js": 20.8,
+      "FastAPI": 14.8
+    },
+    "2026": {
+      "Node.js": 46.4,
+      "React": 41.5,
+      "jQuery": 19.7,
+      "Angular": 16.0,
+      "Vue.js": 17.2,
+      "Next.js": 20.6,
+      "FastAPI": 18.5
+    }
+  },
+  "databases": {
+    "2020": {
+      "PostgreSQL": 36.1,
+      "MySQL": 55.6,
+      "SQLite": 31.2,
+      "Microsoft SQL Server": 33.0,
+      "MongoDB": 26.4,
+      "Redis": 18.3
+    },
+    "2021": {
+      "PostgreSQL": 40.42,
+      "MySQL": 50.18,
+      "SQLite": 32.18,
+      "Microsoft SQL Server": 26.87,
+      "MongoDB": 27.7,
+      "Redis": 20.69
+    },
+    "2022": {
+      "PostgreSQL": 43.59,
+      "MySQL": 46.85,
+      "SQLite": 32.01,
+      "Microsoft SQL Server": 26.87,
+      "MongoDB": 28.3,
+      "Redis": 22.13
+    },
+    "2023": {
+      "PostgreSQL": 45.55,
+      "MySQL": 41.09,
+      "SQLite": 30.9,
+      "Microsoft SQL Server": 25.45,
+      "MongoDB": 25.52,
+      "Redis": 20.41
+    },
+    "2024": {
+      "PostgreSQL": 48.7,
+      "MySQL": 40.3,
+      "SQLite": 33.1,
+      "Microsoft SQL Server": 25.3,
+      "MongoDB": 24.8,
+      "Redis": 20.0
+    },
+    "2025": {
+      "PostgreSQL": 55.6,
+      "MySQL": 40.5,
+      "SQLite": 37.5,
+      "Microsoft SQL Server": 30.1,
+      "MongoDB": 24.0,
+      "Redis": 28.0
+    },
+    "2026": {
+      "PostgreSQL": 57.9,
+      "MySQL": 35.1,
+      "SQLite": 42.1,
+      "Microsoft SQL Server": 27.1,
+      "MongoDB": 19.0,
+      "Redis": 28.3
+    }
+  },
+  "sources": {
+    "2020": "https://survey.stackoverflow.co/2020/",
+    "2021": "https://survey.stackoverflow.co/2021/",
+    "2022": "https://survey.stackoverflow.co/2022/",
+    "2023": "https://survey.stackoverflow.co/2023/",
+    "2024": "https://survey.stackoverflow.co/2024/technology",
+    "2025": "https://survey.stackoverflow.co/2025/technology",
+    "2026": "https://survey.stackoverflow.co/2026/technology/data"
+  },
+  "verified": "2026-12-03",
+  "ai": {
+    "currentUse": {
+      "2023": 43.78,
+      "2024": 61.8,
+      "2025": 78.5
+    },
+    "planning": {
+      "2023": 25.46,
+      "2024": 13.8,
+      "2025": 5.3
+    },
+    "favorable": {
+      "2023": 76.28,
+      "2024": 71.9,
+      "2025": 59.7
+    },
+    "trust": {
+      "2023": 42.15,
+      "2024": 43.0,
+      "2025": 32.7
+    },
+    "distrust": {
+      "2023": 27.17,
+      "2024": 30.4,
+      "2025": 45.7
+    },
+    "adoptionN": {
+      "2023": 89184,
+      "2024": 60907,
+      "2025": 33662
+    },
+    "trustN": {
+      "2023": 39042,
+      "2024": 37302,
+      "2025": 33244
+    },
+    "sources": {
+      "2023": "https://survey.stackoverflow.co/2023/#ai",
+      "2024": "https://survey.stackoverflow.co/2024/ai",
+      "2025": "https://survey.stackoverflow.co/2025/ai",
+      "2026": "https://survey.stackoverflow.co/2026/ai/data"
+    },
+    "2026": {
+      "anyUse": 82.8,
+      "nonusers": 17.2,
+      "codingAssistants": 65.9,
+      "generalChat": 62.5,
+      "agentsWorkflows": 26.2,
+      "n": 17464,
+      "trustWhenVerifiable": 48.0,
+      "trustImportantDecisions": 6.6,
+      "trustN": 14304,
+      "runLocally": 76.5,
+      "validationN": 13162
+    }
+  }
+}

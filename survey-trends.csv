@@ -1,0 +1,115 @@
+category,technology_or_metric,year,percent,population,source,note
+web,Node.js,2020,,All respondents to technology question,https://survey.stackoverflow.co/2020/,Not comparable in this category / not listed
+web,React,2020,35.9,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+web,jQuery,2020,43.3,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+web,Angular,2020,25.1,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+web,Vue.js,2020,17.3,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+web,Next.js,2020,,All respondents to technology question,https://survey.stackoverflow.co/2020/,Not comparable in this category / not listed
+web,FastAPI,2020,,All respondents to technology question,https://survey.stackoverflow.co/2020/,Not comparable in this category / not listed
+web,Node.js,2021,,All respondents to technology question,https://survey.stackoverflow.co/2021/,Not comparable in this category / not listed
+web,React,2021,40.14,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+web,jQuery,2021,34.42,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+web,Angular,2021,22.96,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+web,Vue.js,2021,18.97,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+web,Next.js,2021,,All respondents to technology question,https://survey.stackoverflow.co/2021/,Not comparable in this category / not listed
+web,FastAPI,2021,3.88,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+web,Node.js,2022,47.12,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,React,2022,42.62,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,jQuery,2022,28.57,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,Angular,2022,20.39,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,Vue.js,2022,18.82,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,Next.js,2022,13.52,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,FastAPI,2022,6.02,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+web,Node.js,2023,42.65,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,React,2023,40.58,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,jQuery,2023,21.98,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,Angular,2023,17.46,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,Vue.js,2023,16.38,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,Next.js,2023,16.67,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,FastAPI,2023,7.42,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+web,Node.js,2024,40.8,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,React,2024,39.5,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,jQuery,2024,21.4,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,Angular,2024,17.1,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,Vue.js,2024,15.4,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,Next.js,2024,17.9,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,FastAPI,2024,9.9,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+web,Node.js,2025,48.7,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,React,2025,44.7,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,jQuery,2025,23.4,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,Angular,2025,18.2,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,Vue.js,2025,17.6,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,Next.js,2025,20.8,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,FastAPI,2025,14.8,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+web,Node.js,2026,46.4,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+web,React,2026,41.5,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+web,jQuery,2026,19.7,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+web,Angular,2026,16.0,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+web,Vue.js,2026,17.2,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+web,Next.js,2026,20.6,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+web,FastAPI,2026,18.5,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2020,36.1,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+databases,MySQL,2020,55.6,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+databases,SQLite,2020,31.2,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2020,33.0,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2020,26.4,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+databases,Redis,2020,18.3,All respondents to technology question,https://survey.stackoverflow.co/2020/,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2021,40.42,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+databases,MySQL,2021,50.18,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+databases,SQLite,2021,32.18,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2021,26.87,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2021,27.7,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+databases,Redis,2021,20.69,All respondents to technology question,https://survey.stackoverflow.co/2021/,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2022,43.59,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+databases,MySQL,2022,46.85,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+databases,SQLite,2022,32.01,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2022,26.87,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2022,28.3,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+databases,Redis,2022,22.13,All respondents to technology question,https://survey.stackoverflow.co/2022/,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2023,45.55,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+databases,MySQL,2023,41.09,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+databases,SQLite,2023,30.9,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2023,25.45,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2023,25.52,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+databases,Redis,2023,20.41,All respondents to technology question,https://survey.stackoverflow.co/2023/,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2024,48.7,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+databases,MySQL,2024,40.3,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+databases,SQLite,2024,33.1,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2024,25.3,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2024,24.8,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+databases,Redis,2024,20.0,All respondents to technology question,https://survey.stackoverflow.co/2024/technology,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2025,55.6,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+databases,MySQL,2025,40.5,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+databases,SQLite,2025,37.5,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2025,30.1,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2025,24.0,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+databases,Redis,2025,28.0,All respondents to technology question,https://survey.stackoverflow.co/2025/technology,Published used/worked-with percentage; multiple selections
+databases,PostgreSQL,2026,57.9,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+databases,MySQL,2026,35.1,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+databases,SQLite,2026,42.1,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+databases,Microsoft SQL Server,2026,27.1,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+databases,MongoDB,2026,19.0,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+databases,Redis,2026,28.3,All respondents to technology question,https://survey.stackoverflow.co/2026/technology/data,Published used/worked-with percentage; multiple selections
+ai,currentUse,2023,43.78,Respondents to this AI question,https://survey.stackoverflow.co/2023/#ai,Combined published categories where applicable; question-specific denominators
+ai,currentUse,2024,61.8,Respondents to this AI question,https://survey.stackoverflow.co/2024/ai,Combined published categories where applicable; question-specific denominators
+ai,currentUse,2025,78.5,Respondents to this AI question,https://survey.stackoverflow.co/2025/ai,Combined published categories where applicable; question-specific denominators
+ai,planning,2023,25.46,Respondents to this AI question,https://survey.stackoverflow.co/2023/#ai,Combined published categories where applicable; question-specific denominators
+ai,planning,2024,13.8,Respondents to this AI question,https://survey.stackoverflow.co/2024/ai,Combined published categories where applicable; question-specific denominators
+ai,planning,2025,5.3,Respondents to this AI question,https://survey.stackoverflow.co/2025/ai,Combined published categories where applicable; question-specific denominators
+ai,favorable,2023,76.28,Respondents to this AI question,https://survey.stackoverflow.co/2023/#ai,Combined published categories where applicable; question-specific denominators
+ai,favorable,2024,71.9,Respondents to this AI question,https://survey.stackoverflow.co/2024/ai,Combined published categories where applicable; question-specific denominators
+ai,favorable,2025,59.7,Respondents to this AI question,https://survey.stackoverflow.co/2025/ai,Combined published categories where applicable; question-specific denominators
+ai,trust,2023,42.15,Respondents to this AI question,https://survey.stackoverflow.co/2023/#ai,Combined published categories where applicable; question-specific denominators
+ai,trust,2024,43.0,Respondents to this AI question,https://survey.stackoverflow.co/2024/ai,Combined published categories where applicable; question-specific denominators
+ai,trust,2025,32.7,Respondents to this AI question,https://survey.stackoverflow.co/2025/ai,Combined published categories where applicable; question-specific denominators
+ai,distrust,2023,27.17,Respondents to this AI question,https://survey.stackoverflow.co/2023/#ai,Combined published categories where applicable; question-specific denominators
+ai,distrust,2024,30.4,Respondents to this AI question,https://survey.stackoverflow.co/2024/ai,Combined published categories where applicable; question-specific denominators
+ai,distrust,2025,45.7,Respondents to this AI question,https://survey.stackoverflow.co/2025/ai,Combined published categories where applicable; question-specific denominators
+ai,anyUse,2026,82.8,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,nonusers,2026,17.2,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,codingAssistants,2026,65.9,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,generalChat,2026,62.5,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,agentsWorkflows,2026,26.2,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,trustWhenVerifiable,2026,48.0,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,trustImportantDecisions,2026,6.6,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
+ai,runLocally,2026,76.5,Respondents to specific 2026 AI question,https://survey.stackoverflow.co/2026/ai/data,Changed wording/categories; do not connect to 2023–25 series
